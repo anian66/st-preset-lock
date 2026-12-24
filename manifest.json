@@ -1,0 +1,13 @@
+{
+    "display_name": "预设条目锁 (Preset Lock)",
+    "loading_order": 20,
+    "requires": [],
+    "optional": [],
+    "dependencies": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "anian66",
+    "version": "1.0.0",
+    "homePage": "https://github.com/anian66/st-preset-lock",
+    "auto_update": true
+}
